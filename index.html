@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="de" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projektübersicht | Elio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased min-h-screen flex flex-col justify-between selection:bg-sky-500/30 selection:text-sky-200">
+
+  <!-- Dezenter Hintergrundschein -->
+  <div class="pointer-events-none fixed inset-0 overflow-hidden -z-10">
+    <div class="absolute -top-40 left-1/2 -translate-x-1/2 w-[900px] h-[420px] rounded-full bg-sky-500/10 blur-3xl"></div>
+  </div>
+
+  <!-- Kopfzeile -->
+  <header class="border-b border-slate-800/80 bg-slate-900/60 backdrop-blur">
+    <div class="max-w-7xl mx-auto px-8 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <span class="h-2.5 w-2.5 rounded-full bg-sky-400"></span>
+        <span class="font-bold tracking-wide text-white">Projekt-Hub</span>
+      </div>
+      <span class="text-sm text-slate-400">Auswahl meiner Webseiten</span>
+    </div>
+  </header>
+
+  <!-- Hauptbereich: auf 1920x1080 komplett sichtbar -->
+  <main class="max-w-7xl w-full mx-auto px-8 py-8 flex-1 flex flex-col justify-center">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="inline-block text-xs font-semibold uppercase tracking-widest text-sky-400 bg-sky-950/70 border border-sky-800/60 px-3.5 py-1 rounded-full">
+        Willkommen
+      </span>
+      <h1 class="text-4xl xl:text-5xl font-extrabold text-white mt-4 tracking-tight">
+        Meine Webseiten im Überblick
+      </h1>
+      <p class="text-slate-300 text-base xl:text-lg mt-3 leading-relaxed">
+        Schön, dass Sie da sind. Wählen Sie einfach ein Projekt aus, um direkt zur jeweiligen Seite zu wechseln.
+      </p>
+    </div>
+
+    <!-- 4 Kacheln: 2 aktive Projekte + 2 Platzhalter -->
+    <section aria-label="Webseiten-Links" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+
+      <!-- 1. 3D-Druck-Elio -->
+      <a href="https://ep1neapple.github.io/3D-Druck-Elio/"
+         class="group flex flex-col justify-between rounded-2xl bg-slate-900/80 border border-slate-800 hover:border-sky-400/70 p-6 transition-all duration-200 hover:-translate-y-1 shadow-lg">
+        <div>
+          <div class="flex items-center justify-between mb-5">
+            <span class="text-xs font-semibold uppercase tracking-wider text-sky-400 bg-sky-950/80 border border-sky-800/50 px-2.5 py-1 rounded-md">
+              Aktiv
+            </span>
+            <span class="text-sky-400 text-lg transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+          </div>
+          <h2 class="text-xl font-bold text-white group-hover:text-sky-300 transition-colors">
+            3D Druck
+          </h2>
+          <p class="text-slate-300 text-sm mt-2.5 leading-relaxed">
+            Eigene 3D-Druck-Projekte, Referenzen mit Entstehungsschritten, Preisübersicht und Anfrageformular.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-slate-800/80 text-xs font-medium text-sky-400">
+          Seite öffnen →
+        </div>
+      </a>
+
+      <!-- 2. NFC Programmierung -->
+      <a href="https://ep1neapple.github.io/NFC-Programmierung/"
+         class="group flex flex-col justify-between rounded-2xl bg-slate-900/80 border border-slate-800 hover:border-sky-400/70 p-6 transition-all duration-200 hover:-translate-y-1 shadow-lg">
+        <div>
+          <div class="flex items-center justify-between mb-5">
+            <span class="text-xs font-semibold uppercase tracking-wider text-sky-400 bg-sky-950/80 border border-sky-800/50 px-2.5 py-1 rounded-md">
+              Aktiv
+            </span>
+            <span class="text-sky-400 text-lg transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+          </div>
+          <h2 class="text-xl font-bold text-white group-hover:text-sky-300 transition-colors">
+            NFC Programmierung
+          </h2>
+          <p class="text-slate-300 text-sm mt-2.5 leading-relaxed">
+            NFC-Sticker-Programmierung mit Praxisbeispielen, Preisübersicht und Anfrageformular.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-slate-800/80 text-xs font-medium text-sky-400">
+          Seite öffnen →
+        </div>
+      </a>
+
+      <!-- 3. Zimmer frei -->
+      <a href="https://ep1neapple.github.io/Zimmer-Frei-Website/"
+         class="group flex flex-col justify-between rounded-2xl bg-slate-900/80 border border-slate-800 hover:border-sky-400/70 p-6 transition-all duration-200 hover:-translate-y-1 shadow-lg">
+        <div>
+          <div class="flex items-center justify-between mb-5">
+            <span class="text-xs font-semibold uppercase tracking-wider text-sky-400 bg-sky-950/80 border border-sky-800/50 px-2.5 py-1 rounded-md">
+              Aktiv
+            </span>
+            <span class="text-sky-400 text-lg transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+          </div>
+          <h2 class="text-xl font-bold text-white group-hover:text-sky-300 transition-colors">
+            Zimmer frei
+          </h2>
+          <p class="text-slate-300 text-sm mt-2.5 leading-relaxed">
+            Informationsseite zur Ferienwohnung in Gelsenkirchen mit Details, Preisen und Kontaktmöglichkeiten.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-slate-800/80 text-xs font-medium text-sky-400">
+          Seite öffnen →
+        </div>
+      </a>
+
+
+      <!-- 4. Platzhalter -->
+      <a href="https://google.de"
+         class="group flex flex-col justify-between rounded-2xl bg-slate-900/80 border border-slate-800 hover:border-sky-400/70 p-6 transition-all duration-200 hover:-translate-y-1 shadow-lg">
+        <div>
+          <div class="flex items-center justify-between mb-5">
+            <span class="text-xs font-semibold uppercase tracking-wider text-sky-400 bg-sky-950/80 border border-sky-800/50 px-2.5 py-1 rounded-md">
+              Aktiv
+            </span>
+            <span class="text-sky-400 text-lg transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+          </div>
+          <h2 class="text-xl font-bold text-white group-hover:text-sky-300 transition-colors">
+            4. Platzhalter
+          </h2>
+          <p class="text-slate-300 text-sm mt-2.5 leading-relaxed">
+            Platzhalter
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-slate-800/80 text-xs font-medium text-sky-400">
+          Seite öffnen →
+        </div>
+      </a>
+
+    </section>
+  </main>
+
+  <!-- Fußzeile -->
+  <footer class="border-t border-slate-800/80 py-4 text-center text-xs text-slate-500">
+    © 2027 Elio · Übersicht aller Webseiten
+  </footer>
+
+</body>
+</html>
