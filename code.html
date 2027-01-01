@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="de" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projekte-Übersicht | EP1neapple</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100 font-sans antialiased flex flex-col justify-between selection:bg-sky-500/30 selection:text-sky-200">
+
+  <!-- Dezenter Hintergrundschein -->
+  <div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+    <div class="absolute -top-32 left-1/2 -translate-x-1/2 h-96 w-[42rem] rounded-full bg-sky-500/10 blur-3xl"></div>
+  </div>
+
+  <!-- Kopfzeile -->
+  <header class="border-b border-slate-800/80 bg-slate-900/60 backdrop-blur">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <span class="h-2.5 w-2.5 rounded-full bg-sky-400"></span>
+        <span class="font-bold tracking-wide text-white">EP1neapple · Web-Hub</span>
+      </div>
+      <span class="text-xs sm:text-sm text-slate-400">Alle eigenen Seiten an einem Ort</span>
+    </div>
+  </header>
+
+  <!-- Hauptbereich (füllt den Monitor aus) -->
+  <main class="flex-1 flex items-center max-w-6xl w-full mx-auto px-6 py-10">
+    <div class="w-full space-y-10">
+
+      <!-- Freundliche Begrüßung -->
+      <section class="text-center max-w-2xl mx-auto space-y-3">
+        <span class="inline-block text-xs font-semibold uppercase tracking-wider text-sky-400 bg-sky-950/70 border border-sky-800/60 px-3 py-1 rounded-full">
+          Willkommen
+        </span>
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white">
+          Schön, dass du da bist!
+        </h1>
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+          Wähle einfach eines meiner Projekte aus, um direkt zur jeweiligen Website zu wechseln. Weitere Seiten sind bereits als Platzhalter vorbereitet.
+        </p>
+      </section>
+
+      <!-- Projekt-Links (2x2 auf dem Desktop) -->
+      <section aria-label="Projekt-Links" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- 1. 3D-Druck Elio -->
+        <a
+          href="https://EP1neapple.github.io/3d-druck-elio/"
+          class="group bg-slate-900/80 border border-slate-800 hover:border-sky-400/70 rounded-2xl p-7 transition-all duration-200 flex flex-col justify-between min-h-[12rem] shadow-lg hover:shadow-sky-950/40"
+        >
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold uppercase tracking-wider text-sky-400">Aktiv</span>
+              <span class="text-sky-400 text-lg transition-transform group-hover:translate-x-1 group-hover:-translate-y-1">↗</span>
+            </div>
+            <h2 class="text-2xl font-bold text-white group-hover:text-sky-300 transition-colors">
+              3D-Druck Elio
+            </h2>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              Individuelle 3D-Druck-Projekte, Entstehungsgeschichten, Preisübersicht und Anfrageformular.
+            </p>
+          </div>
+          <div class="pt-5 text-xs text-sky-400/90 font-medium">
+            EP1neapple.github.io/3d-druck-elio/
+          </div>
+        </a>
+
+        <!-- 2. Zimmer frei -->
+        <a
+          href="https://EP1neapple.github.io/zimmer-frei/"
+          class="group bg-slate-900/80 border border-slate-800 hover:border-sky-400/70 rounded-2xl p-7 transition-all duration-200 flex flex-col justify-between min-h-[12rem] shadow-lg hover:shadow-sky-950/40"
+        >
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold uppercase tracking-wider text-sky-400">Ferienwohnung</span>
+              <span class="text-sky-400 text-lg transition-transform group-hover:translate-x-1 group-hover:-translate-y-1">↗</span>
+            </div>
+            <h2 class="text-2xl font-bold text-white group-hover:text-sky-300 transition-colors">
+              Zimmer frei
+            </h2>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              Informationsseite zur Ferienwohnung in Gelsenkirchen mit Details, Preisen und Kontakt.
+            </p>
+          </div>
+          <div class="pt-5 text-xs text-sky-400/90 font-medium">
+            Link ggf. an die finale URL anpassen
+          </div>
+        </a>
+
+        <!-- 3. Platzhalter 1 -->
+        <div class="bg-slate-900/40 border border-dashed border-slate-700/80 rounded-2xl p-7 flex flex-col justify-between min-h-[12rem]">
+          <div class="space-y-2">
+            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Platzhalter</span>
+            <h2 class="text-2xl font-bold text-slate-200">
+              Neues Projekt 3
+            </h2>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Hier kannst du später den Link zu deiner nächsten Website einfügen und die Karte in einen <code class="text-sky-300">&lt;a href="..."&gt;</code>-Block umwandeln.
+            </p>
+          </div>
+          <div class="pt-5 text-xs text-slate-500">
+            In Vorbereitung
+          </div>
+        </div>
+
+        <!-- 4. Platzhalter 2 -->
+        <div class="bg-slate-900/40 border border-dashed border-slate-700/80 rounded-2xl p-7 flex flex-col justify-between min-h-[12rem]">
+          <div class="space-y-2">
+            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Platzhalter</span>
+            <h2 class="text-2xl font-bold text-slate-200">
+              Neues Projekt 4
+            </h2>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Ebenfalls reserviert für ein künftiges Web- oder Schulprojekt mit eigener GitHub Page.
+            </p>
+          </div>
+          <div class="pt-5 text-xs text-slate-500">
+            In Vorbereitung
+          </div>
+        </div>
+
+      </section>
+    </div>
+  </main>
+
+  <!-- Fußzeile -->
+  <footer class="border-t border-slate-800/80 py-4 text-center text-xs text-slate-500">
+    EP1neapple · GitHub Pages Übersicht
+  </footer>
+
+</body>
+</html>
